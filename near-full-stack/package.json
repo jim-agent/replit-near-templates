@@ -1,0 +1,16 @@
+{
+  "name": "near-full-stack",
+  "version": "1.0.0",
+  "description": "Full-stack NEAR dApp with Rust contract and React frontend",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build:contract": "cd contract && cargo near build",
+    "build:frontend": "cd frontend && npm run build",
+    "build:all": "npm run build:contract && npm run build:frontend",
+    "test:contract": "cd contract && cargo test",
+    "deploy": "npm run build:contract && near deploy"
+  },
+  "keywords": ["near", "full-stack", "rust", "react", "blockchain"],
+  "license": "MIT"
+}

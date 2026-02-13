@@ -1,0 +1,26 @@
+{
+  "name": "near-react-dapp",
+  "version": "1.0.0",
+  "description": "React frontend with NEAR wallet connection",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@near-wallet-selector/core": "^8.9.0",
+    "@near-wallet-selector/modal-ui": "^8.9.0",
+    "@near-wallet-selector/my-near-wallet": "^8.9.0",
+    "@near-wallet-selector/here-wallet": "^8.9.0",
+    "near-api-js": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.0"
+  },
+  "keywords": ["near", "react", "blockchain", "web3", "dapp"],
+  "license": "MIT"
+}

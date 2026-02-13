@@ -1,0 +1,13 @@
+run = "npm run dev"
+entrypoint = "frontend/src/App.jsx"
+
+[nix]
+channel = "stable-23_11"
+
+[deployment]
+run = ["sh", "-c", "cd frontend && npm run build && npx serve dist"]
+build = ["sh", "-c", "npm run build:all"]
+
+[[ports]]
+localPort = 5173
+externalPort = 80

@@ -1,0 +1,15 @@
+{
+  "name": "near-js-starter",
+  "version": "1.0.0",
+  "description": "Basic JavaScript project with near-api-js for NEAR Protocol development",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "near-api-js": "^4.0.0"
+  },
+  "keywords": ["near", "blockchain", "web3"],
+  "license": "MIT"
+}
